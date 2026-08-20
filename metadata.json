@@ -1,0 +1,6 @@
+{
+  "name": "FasalFlow",
+  "description": "Mobile-first AgriTech platform for preventing post-harvest crop losses - Move Before You Lose.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
